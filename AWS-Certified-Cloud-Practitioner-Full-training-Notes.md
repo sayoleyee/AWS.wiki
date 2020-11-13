@@ -1,3 +1,5 @@
+
+
 3 distinct options in AWS to interact with AWS cloud platform:
 •	AWS mgt console
 •	AWS command line interface(CLI)
